@@ -1,4 +1,7 @@
-package PACKAGE_NAME;
+abstract public class NewsTask implements Runnable {
+	protected final Article article;
 
-public class NewsTask {
+	public NewsTask(Article article) {
+		this.article = article;
+	}
 }
