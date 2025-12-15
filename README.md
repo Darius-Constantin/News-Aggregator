@@ -31,7 +31,7 @@ The total implementation time was approximately **12 hours**.
 3. **Article Analysis & Aggregation**
    Analysis tasks generated during parsing are stored in a concurrent queue and executed until the queue is exhausted.
 
-🔍 **Keyword Extraction Detail**
+**Keyword Extraction Detail**
 For keyword collection, each article’s text is split into chunks of **512 characters**. If a chunk boundary falls in the middle of a word, the chunk is extended to include the full word, ensuring correctness.
 
 ---
@@ -111,7 +111,7 @@ Execution time was measured three times for each thread count, and the average w
 
 Although article analysis itself scales well, I/O and sorting dominate execution time as the dataset grows.
 
-🧠 **Conclusion:**
+**Conclusion:**
 On the tested system, the optimal trade-off between performance and efficiency is achieved with **6 threads**.
 
 ---
@@ -130,3 +130,4 @@ On the tested system, the optimal trade-off between performance and efficiency i
 **Darius Constantin**
 
 * [gitHub/Darius-Constantin](https://github.com/Darius-Constantin)
+
