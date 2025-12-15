@@ -122,3 +122,11 @@ On the tested system, the optimal trade-off between performance and efficiency i
 - Parallelize output file writing to further improve scalability
 - Explore task batching strategies to reduce synchronization overhead
 - Evaluate performance on larger datasets and different hardware configurations
+
+---
+
+## Author
+
+**Darius Constantin**
+
+* [gitHub/Darius-Constantin](https://github.com/Darius-Constantin)
